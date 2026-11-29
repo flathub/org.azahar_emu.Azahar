@@ -90,6 +90,7 @@
                 "-DCMAKE_LINKER=lld",
                 "-DENABLE_QT_TRANSLATION=ON",
                 "-DENABLE_DISCORD_RPC=ON",
+                "-DENABLE_FFMPEG=OFF",
                 "-DUSE_SYSTEM_SDL2=ON"
             ],
             "cleanup": [
@@ -104,8 +105,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/azahar-emu/azahar/releases/download/2126.2/azahar-unified-source-2126.2.tar.xz",
-                    "sha256": "85c8b56fac703df04720125044b8ff887997911858a6cde545dfb1107ba4cd26"
+                    "url": "https://github.com/azahar-emu/azahar/releases/download/2127.1/azahar-unified-source-2127.1.tar.xz",
+                    "sha256": "09e50e7a9e4ed843cb3425cc484b65209d61e5ffd22d68577ce07707580adca5"
                 },
                 {
                     "type": "file",
